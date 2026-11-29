@@ -1,4 +1,4 @@
-﻿namespace _11_Methodlar_Overload
+﻿namespace _11_Methodlar_4_Overload
 {
     internal class Program
     {
@@ -23,6 +23,7 @@
             //İşlem yap(IslemYap) adlı methodumuz olacak 4 farklı aynı isimde yapı olacak + - * / işlemleri yapacak bu işlem yap methodu
 
             IslemYap(10,10.5);
+            IslemYap(x:10,y:22.5);
         }
         static void Yaz()
         {
