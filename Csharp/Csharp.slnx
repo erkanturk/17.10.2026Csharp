@@ -30,4 +30,7 @@
   <Project Path="11_Methodlar_Overload/11_Methodlar_4_Overload.csproj" Id="1d8f144c-224a-4d1c-b152-16dd52d22e6a" />
   <Project Path="12_MatMethodlar/12_MatMethodlar.csproj" Id="c6c9fcd7-abfc-4711-8cde-c285bff59aed" />
   <Project Path="13_StringMethodlar/13_StringMethodlar.csproj" Id="c0e25afe-f48a-48b5-81f0-eea0948f30d9" />
+  <Project Path="14_ArrayList/14_ArrayList.csproj" Id="0e4f7813-0710-4456-9a18-62de65af8dc9" />
+  <Project Path="15_Queue/15_Queue.csproj" Id="480782a2-3fa6-4dac-ab77-366aa5a9c282" />
+  <Project Path="16_Stack/16_Stack.csproj" Id="cb4876b1-e5cf-4743-9ecb-489deea6c858" />
 </Solution>
