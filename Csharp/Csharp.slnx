@@ -33,4 +33,8 @@
   <Project Path="14_ArrayList/14_ArrayList.csproj" Id="0e4f7813-0710-4456-9a18-62de65af8dc9" />
   <Project Path="15_Queue/15_Queue.csproj" Id="480782a2-3fa6-4dac-ab77-366aa5a9c282" />
   <Project Path="16_Stack/16_Stack.csproj" Id="cb4876b1-e5cf-4743-9ecb-489deea6c858" />
+  <Project Path="17_Sorted_list/17_Sorted_list.csproj" Id="fbc0bfa3-0163-4b56-b559-50e742975280" />
+  <Project Path="18_HashTable/18_HashTable.csproj" Id="9d5681ff-ca27-4bbe-97ae-0642d56ac502" />
+  <Project Path="19_List/19_List.csproj" Id="d6685b14-8754-4a45-b611-6811d4c5b429" />
+  <Project Path="19_List_2/19_List_2.csproj" Id="88ba9d7e-3552-4702-93cd-f6cd57491d73" />
 </Solution>
