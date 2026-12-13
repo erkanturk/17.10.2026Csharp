@@ -37,4 +37,8 @@
   <Project Path="18_HashTable/18_HashTable.csproj" Id="9d5681ff-ca27-4bbe-97ae-0642d56ac502" />
   <Project Path="19_List/19_List.csproj" Id="d6685b14-8754-4a45-b611-6811d4c5b429" />
   <Project Path="19_List_2/19_List_2.csproj" Id="88ba9d7e-3552-4702-93cd-f6cd57491d73" />
+  <Project Path="20_Class/20_Class.csproj" Id="1a65ca60-1de8-42c3-849c-071f1a5c8ab3" />
+  <Project Path="20_Class_2/20_Class_2.csproj" Id="1ecf9004-8cdc-4fd5-9616-3c3a1df72819" />
+  <Project Path="20_Class_3_Static_NonStatic/20_Class_3_Static_NonStatic.csproj" Id="68706675-319f-4ede-a6fd-38466a1fa898" />
+  <Project Path="21_Enum_Sabitler/21_Enum_Sabitler.csproj" Id="6ed533cc-7b1a-4a26-b57f-eae05654bd66" />
 </Solution>
